@@ -14,7 +14,7 @@ terms.tsv：每行“旧词<TAB>新词”；以 # 开头的行和空行忽略。
   - 公式续行（以“= 数字”开头的行）不是标题，会被正常处理。
 范围：books/<分册>/ 下所有 .typ（章、附录、图的源码）。
 
-用法约定见 .claude/skills/digitize-book/revise-book.md。先试运行，逐条看 re: 规则的上下文，再 --apply。
+用法约定见 .agents/skills/digitize-book/revise-book.md。先试运行，逐条看 re: 规则的上下文，再 --apply。
 """
 import argparse, glob, os, re, sys
 

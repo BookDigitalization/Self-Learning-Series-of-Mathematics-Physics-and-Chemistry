@@ -7,7 +7,7 @@
 - **`Set-Location`/`cd` 会一直保留**，之后的相对路径全变了。尽量用绝对路径，或不 `cd`。
 - `python -I`（隔离模式）看不到 `PYTHONPATH` 和用户站点包；需要第三方包就不用 `-I`。本机没有 Pillow；PyMuPDF 够用（画框用 `page.draw_rect`，拼缩略图用 `show_pdf_page`）。
 - `render-pages.py` 的页码参数是一个字符串，范围写 `413,528-529`，不能用空格分隔多个页。
-- 下载 `@preview` 包报代理错误时，在**同一条命令里**设 `$env:HTTPS_PROXY`（见 `CLAUDE.local.md`）。
+- 下载 `@preview` 包报代理错误时，在**同一条命令里**设 `$env:HTTPS_PROXY`（见 `.agents/local-environment.md`）。
 - 终端里中文路径、中文输出偶尔乱码，不影响文件内容，必要时用 python 输出。
 
 ## Typst

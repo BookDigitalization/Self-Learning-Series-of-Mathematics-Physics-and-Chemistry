@@ -10,7 +10,7 @@
 
 ## 进度
 
-各册按“录入 → 逐章对照扫描核对 → 改订（订正原书错误、旧词现代化）→ 整书版面通读 → 发版”五个阶段推进（做法见 `.claude/skills/digitize-book/`）。**已有 10 册发布于 [Release v0.0.2](../../releases/tag/v0.0.2)（含成书 PDF 与各册改订记录）。** 各册改动见该册 `REVISIONS.md`，存疑处见 `CHECKLIST.md`。
+各册按“录入 → 逐章对照扫描核对 → 改订（订正原书错误、旧词现代化）→ 整书版面通读 → 发版”五个阶段推进（做法见 `.agents/skills/digitize-book/`）。**已有 10 册发布于 [Release v0.0.2](../../releases/tag/v0.0.2)（含成书 PDF 与各册改订记录）。** 各册改动见该册 `REVISIONS.md`，存疑处见 `CHECKLIST.md`。
 
 | 分册 | 目录 | 原书页数 | 录入 | 核对 | 改订 | 版面通读 | 发版 |
 |---|---|---|---|---|---|---|---|
@@ -38,7 +38,7 @@
 | [docs/TYPESETTING.md](docs/TYPESETTING.md) | 图书模板选型、彩色方框版式与分类原则 |
 | [common/TERMINOLOGY.md](common/TERMINOLOGY.md) | 全丛书用词对照与处理方式 |
 | `books/<分册>/REVISIONS.md`、`CHECKLIST.md` | 各册相对原书的改动、存疑处 |
-| [CLAUDE.md](CLAUDE.md) | 项目完整规则（AI 协作用） |
+| [AGENTS.md](AGENTS.md) | 项目完整规则（AI 协作用） |
 
 成书 PDF 在 [GitHub Releases](../../releases) 下载。仓库只提交源码，所有 PDF（包括原书扫描和生成结果）都不提交。
 

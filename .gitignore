@@ -7,8 +7,8 @@ build/
 fonts/
 
 # 本机私有配置
-CLAUDE.local.md
-.claude/settings.local.json
+.agents/local-environment.md
+.omo/
 
 # Python
 __pycache__/

@@ -1,10 +1,10 @@
 # 几何册录入细则（平面几何、立体几何、三角、解析几何）
 
-在 `CLAUDE.md`“工作流程”和代数各册做法的基础上，几何册多了**大量插图**和**证明格式**。本文只写几何册特有的做法。
+在 `AGENTS.md`“工作流程”和代数各册做法的基础上，几何册多了**大量插图**和**证明格式**。本文只写几何册特有的做法。
 
 ## 一、录入前先读
 
-1. `CLAUDE.md`（尤其“工作流程”“质量要求”）、`common/TERMINOLOGY.md`、`common/math-terms.tsv`（已定的现代用词，录入时直接写成现代说法）。
+1. `AGENTS.md`（尤其“工作流程”“质量要求”）、`common/TERMINOLOGY.md`、`common/math-terms.tsv`（已定的现代用词，录入时直接写成现代说法）。
 2. `common/geo.typ`（插图小工具）、`common/series.typ` 里的组件（`exercise`、`review`、`summary`、`sol`、`analysis`、`note-small`、`example`、`ex`、`dnote`、`unclear`、`fig`、`plainfig`、`px-canvas`、`rt`、`ju`/`fen`/`dou`）。
 3. 版式参考：`books/algebra-4/chapters/ch01.typ`（页码注释、公式、习题）、`books/physics-1/chapters/`（习题里带插图的写法、`#fig`）。
 
@@ -24,7 +24,7 @@
 - **习题必须用 `#exercise("x·y")[ + 题 … + 题 … ]`**（series.typ 组件，自动加标签 <ex-x·y>，习题答案靠它交叉引用；不要手写“1\.”段落）。题号跨页连续；题后的提示、插图缩进四格放在所属题目下（写法参考 `books/physics-1/chapters/ch01.typ`）；某节习题一部分在你的段里、其余在下一段时，下一段用 `#set enum(start: n)` 续号，并在备忘里写明。例题标签写成 `#ex[例 1.][…]`（原书带点就带点）。
 - 证明里一行一步（行首“∵”“∴”“又”）：章文件里 `#import "/common/geo.typ": step`（`step(body)` 是左缩进两字的一行），内容用行内公式加文字，括号里的理由（如“（s.a.s.）”）照录；不要用独立公式。
 - 星号 * 的题或节（选学内容）照原书标：节用 `#heading(level: 2, numbering: star-heading-numbering)[…]`，题在题号后写 `\*`。
-- 用词、标点：见 `CLAUDE.md` 与 `TERMINOLOGY.md`（句末“．”改“。”，旧词按表替换）。表里没有、但你觉得是旧用词的词（如“迭合”），**照原书录入**，记进备忘，由负责人定。
+- 用词、标点：见 `AGENTS.md` 与 `TERMINOLOGY.md`（句末“．”改“。”，旧词按表替换）。表里没有、但你觉得是旧用词的词（如“迭合”），**照原书录入**，记进备忘，由负责人定。
 - **疑似原书错误一律照录**，在备忘里写明页码、位置、你认为的正确内容和依据；不要自行改。
 - 看不清的字：`#unclear[猜测]`，并写进备忘。**不要凭常识补写**。
 

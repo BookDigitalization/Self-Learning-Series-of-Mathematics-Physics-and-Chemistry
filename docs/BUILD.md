@@ -53,7 +53,7 @@ just build algebra-4                # 整书编译到 build/algebra-4.pdf
 just check algebra-4                # 整书编译，有错误或警告就失败（提交前用，只检查指定的一册）
 just watch algebra-4                # 写作时监视整书，保存即重新编译
 just chapter algebra-4 7            # 只编译第 7 章，很快（输出 build/solo/ch07.pdf）
-just solo geometry-1 "ch01.typ ch01b.typ" --png 1-3   # 数学册单独编译若干章文件（参数见 scripts/solo-compile.py；几何册见 .claude/skills/digitize-book/geometry.md）
+just solo geometry-1 "ch01.typ ch01b.typ" --png 1-3   # 数学册单独编译若干章文件（参数见 scripts/solo-compile.py；几何册见 .agents/skills/digitize-book/geometry.md）
 just png algebra-4 20-24            # 把成书 PDF 的 20–24 页导出成 PNG 核对
 just scan algebra-4 7-9             # 渲染原书第 7–9 页（带坐标网格），用来量图
 just scan-plain algebra-4 7-9       # 渲染原书页（不带网格）
@@ -67,4 +67,4 @@ just tag-all 0.0.3                  # 发版：检查全部 10 册后在本地�
 just tag algebra-4 0.1.0            # 只发一册：tag algebra-4-v0.1.0
 ```
 
-发版只推送 tag（`git push origin v0.0.3`），由 GitHub Actions 编译全部分册并发布一个 Release；推送前请先确认 `just todo` 与各册 `REVISIONS.md`，见 `.claude/skills/digitize-book/SKILL.md` 的“发版”。
+发版只推送 tag（`git push origin v0.0.3`），由 GitHub Actions 编译全部分册并发布一个 Release；推送前请先确认 `just todo` 与各册 `REVISIONS.md`，见 `.agents/skills/digitize-book/SKILL.md` 的“发版”。

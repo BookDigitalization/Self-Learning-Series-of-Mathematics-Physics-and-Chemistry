@@ -4,8 +4,8 @@
 
 ## 一、先读
 
-1. `CLAUDE.md`（质量要求、标点、编号、插图规则、不要做的事）。
-2. `.claude/skills/digitize-book/SKILL.md`、`verify-scans.md`、`pitfalls.md`。
+1. `AGENTS.md`（质量要求、标点、编号、插图规则、不要做的事）。
+2. `.agents/skills/digitize-book/SKILL.md`、`verify-scans.md`、`pitfalls.md`。
 3. `common/TERMINOLOGY.md` 4.4、4.5 和 `common/math-terms.tsv`：已定的现代用词**一开始就写成现代说法**——叫作、读作、写作、化作、记作、看作、当作、改作、变作、作除数、作被除数、作为、那么、一横、不恰当、像（相像、正像）、图像、连接、两个等。“进行”义的“做”（先做、不能做、做乘法）不改。表里没有的词一律照原书，别自行现代化；发现新旧词记在报告里。
 4. 样板：`books/algebra-1/chapters/ch05.typ`、`ch03b.typ`（正文写法），`books/algebra-1/figures/*.typ`（CeTZ 画图），`common/series.typ`（可用组件）。
 

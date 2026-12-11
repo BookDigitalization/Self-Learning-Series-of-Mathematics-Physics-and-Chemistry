@@ -1,7 +1,7 @@
 # 数理化自学丛书数字化项目的常用操作。运行 `just` 列出所有命令。
 # 需要：just、typst、uv（Python 和 PyMuPDF 由 uv 自动安装）。字体先 `just fonts`。
 # Windows 用 PowerShell（pwsh），Linux / macOS 用 bash：写法不同的命令各写一份，分别标 [windows] / [unix]，改一个要同步改另一个。
-# 下载 @preview 包报 Proxy 错误时，先设置 HTTPS_PROXY（PowerShell：$env:HTTPS_PROXY=…；bash：export HTTPS_PROXY=…；见 CLAUDE.local.md）。
+# 下载 @preview 包报 Proxy 错误时，先设置 HTTPS_PROXY（PowerShell：$env:HTTPS_PROXY=…；bash：export HTTPS_PROXY=…；见 .agents/local-environment.md）。
 
 set shell := ["bash", "-euo", "pipefail", "-c"]
 set windows-shell := ["pwsh", "-NoProfile", "-Command"]
